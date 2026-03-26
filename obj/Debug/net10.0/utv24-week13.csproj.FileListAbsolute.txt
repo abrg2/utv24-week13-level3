@@ -1,0 +1,14 @@
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\bin\Debug\net10.0\utv24-week13.exe
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\bin\Debug\net10.0\utv24-week13.deps.json
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\bin\Debug\net10.0\utv24-week13.runtimeconfig.json
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\bin\Debug\net10.0\utv24-week13.dll
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\bin\Debug\net10.0\utv24-week13.pdb
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\obj\Debug\net10.0\utv24-week13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\obj\Debug\net10.0\utv24-week13.AssemblyInfoInputs.cache
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\obj\Debug\net10.0\utv24-week13.AssemblyInfo.cs
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\obj\Debug\net10.0\utv24-week13.csproj.CoreCompileInputs.cache
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\obj\Debug\net10.0\utv24-week13.dll
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\obj\Debug\net10.0\refint\utv24-week13.dll
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\obj\Debug\net10.0\utv24-week13.pdb
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\obj\Debug\net10.0\utv24-week13.genruntimeconfig.cache
+C:\Users\Andreas\source\repos\Lectures\UTV-24\utv24-week13\obj\Debug\net10.0\ref\utv24-week13.dll
